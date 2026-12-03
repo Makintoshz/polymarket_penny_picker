@@ -1,0 +1,2 @@
+# Needed only for LIVE=yes (Python 3.11+). The dry run uses the standard library only.
+polymarket-client>=0.21,<0.22

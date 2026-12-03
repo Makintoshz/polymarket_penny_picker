@@ -1,0 +1,15 @@
+# secrets - never commit
+config.env
+
+# local runs
+live_trades.csv
+live_summary.txt
+live_pending.json
+live_bot.log
+STOP
+
+# python / mac
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
