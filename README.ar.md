@@ -1,5 +1,7 @@
 # Polymarket Penny Picker
 
+**⚠️ هذا المشروع تعليمي وتجريبي فقط. مو نصيحة مالية، ومو أداة للربح.**
+
 *فيه مثل جميل يقول "تلقط سنتات جدام شيول ماشي": أرباح صغيرة كثيرة، مع خطر خسارة نادرة.*
 
 بوت بسيط لأسواق "Up or Down" في Polymarket، مدة الجولة فيها 5 دقايق (BTC و ETH و SOL).
@@ -80,3 +82,13 @@ python3 -m venv .venv
 ## الرخصة
 
 [MIT](LICENSE). البرنامج مقدّم كما هو بدون أي ضمان.
+
+## ادعمني
+
+إذا استفدت من المشروع، تقدر تدعمه هنا:
+
+- **Bitcoin (BTC):** `bc1qzygngwzmvtm8ec3lufxn38p5le37yncst0ptme`
+- **Ethereum (ETH):** `0xf657Bc52bb3eFC44276f521aa947229c92A22651`
+- **USDT (TRON / TRC20):** `TSnDYLQnwF9uBwj1p9N1chL8EYbwgWjRhS`
+- **PayPal:** https://www.paypal.com/ncp/payment/TMERR4EV3MGXG
+- **Ko-fi:** https://ko-fi.com/makintoshz

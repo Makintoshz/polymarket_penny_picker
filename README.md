@@ -1,5 +1,7 @@
 # Polymarket Penny Picker
 
+**⚠️ This project is for educational and testing purposes only. It is experimental, not financial advice, and not a tool for making money.**
+
 *There's a nice saying, "picking up pennies in front of a steamroller": many small wins, with the risk of a rare loss.*
 
 A simple bot for Polymarket's 5-minute crypto "Up or Down" markets (BTC, ETH, SOL).
@@ -91,3 +93,13 @@ and was tested offline only. Start with the minimum stake and watch it.
 ## License
 
 [MIT](LICENSE). Provided as is, without warranty.
+
+## Support me
+
+If this project helped you, you can support it here:
+
+- **Bitcoin (BTC):** `bc1qzygngwzmvtm8ec3lufxn38p5le37yncst0ptme`
+- **Ethereum (ETH):** `0xf657Bc52bb3eFC44276f521aa947229c92A22651`
+- **USDT (TRON / TRC20):** `TSnDYLQnwF9uBwj1p9N1chL8EYbwgWjRhS`
+- **PayPal:** https://www.paypal.com/ncp/payment/TMERR4EV3MGXG
+- **Ko-fi:** https://ko-fi.com/makintoshz
