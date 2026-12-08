@@ -1,8 +1,8 @@
 # Polymarket Penny Picker
 
-**⚠️ This project is for educational and testing purposes only. It is experimental, not financial advice, and not a tool for making money.**
+**This project is for educational and testing purposes only. It is experimental, not financial advice, and not a tool for making money.**
 
-*There's a nice saying, "picking up pennies in front of a steamroller": many small wins, with the risk of a rare loss.*
+_There's a nice saying, "picking up pennies in front of a steamroller": many small wins, with the risk of a rare loss._
 
 A simple bot for Polymarket's 5-minute crypto "Up or Down" markets (BTC, ETH, SOL).
 It tests a popular idea: in the last 30 seconds, buy the side that is almost sure to win
@@ -14,11 +14,11 @@ Read the [disclaimer](DISCLAIMER.md) before using real money.
 
 ## Results (December 2026)
 
-| Test | Trades | Win rate | Avg price paid | Return |
-|---|---:|---:|---:|---:|
-| Backtest: last 120 s, price 0.82-0.98 | 1,989 | 89.7% | 0.903 | -1.03% |
-| Backtest: last 30 s, price 0.90-0.99 (this bot's rule) | 347 | 97.4% | 0.951 | +2.29% (+1.25% if filled 0.01 higher) |
-| Paper trading on live order books (11.5 h) | 57 | 93.0% | 0.955 | -2.85% |
+| Test                                                   | Trades | Win rate | Avg price paid |                                Return |
+| ------------------------------------------------------ | -----: | -------: | -------------: | ------------------------------------: |
+| Backtest: last 120 s, price 0.82-0.98                  |  1,989 |    89.7% |          0.903 |                                -1.03% |
+| Backtest: last 30 s, price 0.90-0.99 (this bot's rule) |    347 |    97.4% |          0.951 | +2.29% (+1.25% if filled 0.01 higher) |
+| Paper trading on live order books (11.5 h)             |     57 |    93.0% |          0.955 |                                -2.85% |
 
 - Backtest: 2,592 resolved markets from Nov 30 to Dec 3, 2026. One $50 trade per market,
   entered at the price of a real trade, with Polymarket's taker fees.
@@ -71,15 +71,15 @@ and was tested offline only. Start with the minimum stake and watch it.
 
 ## Settings (`config.env`)
 
-| Key | Default | Meaning |
-|---|---|---|
-| `LIVE` | `no` | `yes` sends real orders |
-| `STAKE_USD` | `5` | dollars per trade (minimum 5) |
-| `DAILY_LOSS_LIMIT_USD` | `20` | stop for the rest of the UTC day after this loss |
-| `MAX_TRADES_PER_DAY` | `150` | daily cap |
-| `ASSETS` | `btc,eth,sol` | markets to trade |
-| `MIN_PRICE` / `MAX_PRICE` | `0.90` / `0.99` | price band for the leading side |
-| `ENTRY_WINDOW` / `MIN_SECONDS_LEFT` | `30` / `3` | when to buy (seconds before the end) |
+| Key                                 | Default         | Meaning                                          |
+| ----------------------------------- | --------------- | ------------------------------------------------ |
+| `LIVE`                              | `no`            | `yes` sends real orders                          |
+| `STAKE_USD`                         | `5`             | dollars per trade (minimum 5)                    |
+| `DAILY_LOSS_LIMIT_USD`              | `20`            | stop for the rest of the UTC day after this loss |
+| `MAX_TRADES_PER_DAY`                | `150`           | daily cap                                        |
+| `ASSETS`                            | `btc,eth,sol`   | markets to trade                                 |
+| `MIN_PRICE` / `MAX_PRICE`           | `0.90` / `0.99` | price band for the leading side                  |
+| `ENTRY_WINDOW` / `MIN_SECONDS_LEFT` | `30` / `3`      | when to buy (seconds before the end)             |
 
 - Pause: create a file named `STOP` in the folder. Stop: `Ctrl+C`.
 - Output: `live_summary.txt` (totals), `live_trades.csv` (every trade), `live_bot.log`.
